@@ -88,7 +88,7 @@ footer:
     version: false
   # -------------------------------------------------------------
   # Any custom text can be defined here.
-  #custom_text: Hosted by <a target="_blank" rel="external nofollow" href="https://pages.coding.me"><b>Coding Pages</b></a>
+  custom_text: '<a href="https://beian.miit.gov.cn" target="_blank" rel="noopener noreferrer">粤ICP备19084626号</a>'
 
 # ---------------------------------------------------------------
 # SEO Settings
