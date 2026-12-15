@@ -1,0 +1,24 @@
+config/_config.yml
+  s_6dcfdc415817dc::t_39fbd8a487322d 15
+themes/next/_config.yml
+  s_6dcfdc415817dc::t_e2bf650d1405d4 91
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "ae3d1678fa1948986b9022ad64b0151f2a20ee26",
+  "prompts": {},
+  "logical_commit_id": "ae3d1678fa1948986b9022ad64b0151f2a20ee26",
+  "sessions": {
+    "s_6dcfdc415817dc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a278b0-e6d1-7321-a180-e7be138d68f4",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "xiejunxing <xiejunxing@bigo.sg>",
+      "total_additions": 4,
+      "total_deletions": 4
+    }
+  }
+}
